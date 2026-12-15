@@ -1,0 +1,15 @@
+# gameboy.kr 업데이트 기록
+
+게임 소식 사이트 **gameboy.kr** 의 새 기능과 바뀐 점을 날짜순으로 남기는 저장소입니다. 새 기록이 맨 위에 옵니다. 사이트 안의 전체 기록은 [업데이트 로그](https://gameboy.kr/updates/)에 있습니다.
+
+## 기록
+
+| 날짜 | 내용 |
+|---|---|
+| 2026-12-16 | [코블버스 한국어 위키 1.8.1 기준으로 갱신](notes/2026-12-16-cobbleverse-wiki-1-8-1.md) |
+
+## 다른 곳에서 보기
+
+- [gameboy.kr 업데이트 로그](https://gameboy.kr/updates/)
+- [sunghee.kr 작업 기록](https://sunghee.kr/bbs/board.php?bo_table=log)
+- [공식 디스코드](https://discord.gameboy.kr)
