@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-30 | [방송 채널 랭킹의 갱신 시각과 채널 소개 오류 수정](notes/2026-12-30-streamer-ranking-refresh-time.md) |
 | 2026-12-25 | [치지직 정산 계산기에 2027년 원천세율 2.2% 반영](notes/2026-12-25-chzzk-settlement-withholding.md) |
 | 2026-12-18 | [메인 화면에 지금 LIVE 방송 목록을 다시 넣고 새로 꾸밈](notes/2026-12-18-home-live-section.md) |
 | 2026-12-18 | [방송 채널 등록에서 치지직 라이브 주소도 받도록 변경](notes/2026-12-18-chzzk-live-url-register.md) |
