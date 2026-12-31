@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2027-01-01 | [코블버스 한국어 위키 변경 이력에 버전 번호 안내 추가](notes/2027-01-01-cobbleverse-wiki-version-note.md) |
 | 2026-12-30 | [코블버스 서버 사이트 공개](notes/2026-12-30-cobbleverse-server-site.md) |
 | 2026-12-30 | [방송 채널 랭킹의 갱신 시각과 채널 소개 오류 수정](notes/2026-12-30-streamer-ranking-refresh-time.md) |
 | 2026-12-25 | [치지직 정산 계산기에 2027년 원천세율 2.2% 반영](notes/2026-12-25-chzzk-settlement-withholding.md) |
